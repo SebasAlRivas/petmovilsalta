@@ -3,106 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PetMovil Salta · Datos para Transferir</title>
+  <title>PetMovil · Datos para Transferir</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: linear-gradient(180deg, #e8f7ee 0%, #e3f4fc 55%, #f4f9fc 100%);
+      background: linear-gradient(180deg, #ecfdf5 0%, #e0f2fe 100%);
       color: #0f172a;
       display: flex;
       flex-direction: column;
       align-items: center;
       min-height: 100vh;
       padding: 24px 16px;
-      gap: 14px;
+      gap: 16px;
     }
     .header {
       text-align: center;
-      max-width: 390px;
+      max-width: 380px;
       width: 100%;
     }
-    .brand-logo {
-      width: 120px;
+    .car-pets-svg {
+      width: 128px;
       height: auto;
-      margin: 0 auto 6px;
+      margin: 0 auto 8px;
       display: block;
     }
     .brand-name {
-      font-size: 1.75rem;
+      font-size: 1.45rem;
       font-weight: 900;
-      letter-spacing: -0.02em;
       color: #166534;
-      line-height: 1.05;
-    }
-    .brand-city {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: #0369a1;
-      margin: 4px 0 10px;
-    }
-    .brand-city::before,
-    .brand-city::after {
-      content: "";
-      width: 18px;
-      height: 2px;
-      background: #0284c7;
-      border-radius: 2px;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
     }
     .badge {
       display: inline-block;
       font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: #0f766e;
       background-color: #ccfbf1;
       border: 1px solid #99f6e4;
       padding: 5px 12px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     h1 {
-      font-size: 1.35rem;
+      font-size: 1.5rem;
       font-weight: 800;
       color: #0f172a;
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
     .subtitulo {
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       color: #475569;
     }
     .card {
       background: #ffffff;
-      padding: 20px;
-      border-radius: 20px;
-      box-shadow: 0 10px 26px rgba(15, 118, 110, 0.09);
+      padding: 22px 20px;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(14, 116, 144, 0.08);
       border: 1px solid #bae6fd;
       width: 100%;
-      max-width: 390px;
+      max-width: 380px;
     }
     .etiqueta {
-      font-size: 0.76rem;
-      font-weight: 800;
+      font-size: 0.75rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.06em;
       color: #0369a1;
       margin-bottom: 8px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 6px;
     }
     .etiqueta::before {
       content: "";
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #22c55e, #0284c7);
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
       display: inline-block;
     }
     .titular {
@@ -120,14 +101,14 @@
       padding: 14px 16px;
       font-size: 1.38rem;
       font-weight: 800;
-      color: #166534;
+      color: #0f766e;
       margin-bottom: 14px;
       text-align: center;
       word-break: break-all;
       user-select: all;
     }
     button {
-      background: linear-gradient(135deg, #16a34a 0%, #0284c7 100%);
+      background: linear-gradient(135deg, #10b981 0%, #0284c7 100%);
       color: #ffffff;
       border: none;
       border-radius: 12px;
@@ -145,71 +126,72 @@
       transform: scale(0.98);
     }
     button.copiado {
-      background: #15803d;
-    }
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 6px;
-      max-width: 390px;
-      width: 100%;
-    }
-    .chip {
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: #1e3a8a;
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid #cbd5e1;
-      padding: 5px 10px;
-      border-radius: 999px;
+      background: #16a34a;
     }
     .footer-card {
       background: #ffffff;
       padding: 16px 20px;
       border-radius: 16px;
-      border: 1px solid #bbf7d0;
-      max-width: 390px;
+      border: 1px solid #d1fae5;
+      max-width: 380px;
       width: 100%;
       text-align: left;
     }
     .gracias {
-      font-size: 0.96rem;
-      font-weight: 800;
-      color: #166534;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #0f766e;
       margin-bottom: 4px;
     }
     .nota {
       font-size: 0.84rem;
-      color: #475569;
-      line-height: 1.45;
-      margin-bottom: 10px;
-    }
-    .contacto {
-      font-size: 0.8rem;
-      color: #0369a1;
-      font-weight: 600;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 6px;
+      color: #64748b;
+      line-height: 1.4;
     }
   </style>
 </head>
 <body>
   <div class="header">
-    <svg class="brand-logo" viewBox="0 0 140 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M18 36C22 20 42 12 70 12C98 12 118 20 122 36" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round"/>
-      <circle cx="48" cy="28" r="7" fill="#a16207"/>
-      <circle cx="70" cy="26" r="7.5" fill="#f97316"/>
-      <circle cx="92" cy="28" r="7" fill="#64748b"/>
-      <circle cx="70" cy="7" r="3" fill="#22c55e"/>
-      <circle cx="63" cy="9" r="2" fill="#22c55e"/>
-      <circle cx="77" cy="9" r="2" fill="#22c55e"/>
+    <svg class="car-pets-svg" viewBox="0 0 160 86" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Huellas -->
+      <circle cx="20" cy="20" r="3" fill="#6ee7b7"/>
+      <circle cx="15" cy="14" r="1.6" fill="#6ee7b7"/>
+      <circle cx="20" cy="12" r="1.6" fill="#6ee7b7"/>
+      <circle cx="25" cy="14" r="1.6" fill="#6ee7b7"/>
+
+      <circle cx="140" cy="22" r="3" fill="#7dd3fc"/>
+      <circle cx="135" cy="16" r="1.6" fill="#7dd3fc"/>
+      <circle cx="140" cy="14" r="1.6" fill="#7dd3fc"/>
+      <circle cx="145" cy="16" r="1.6" fill="#7dd3fc"/>
+
+      <!-- Perro asomado -->
+      <circle cx="64" cy="37" r="9.5" fill="#d97706" stroke="#334155" stroke-width="2"/>
+      <ellipse cx="55" cy="35" rx="3.5" ry="6.5" fill="#92400e" stroke="#334155" stroke-width="1.8"/>
+      <ellipse cx="73" cy="35" rx="3.5" ry="6.5" fill="#92400e" stroke="#334155" stroke-width="1.8"/>
+      <circle cx="61" cy="36" r="1.3" fill="#0f172a"/>
+      <circle cx="67" cy="36" r="1.3" fill="#0f172a"/>
+      <circle cx="64" cy="40" r="2" fill="#0f172a"/>
+
+      <!-- Gato asomado -->
+      <circle cx="94" cy="38" r="8.5" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+      <path d="M87 33L86 24L92 30Z" fill="#fb923c" stroke="#334155" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M101 33L102 24L96 30Z" fill="#fb923c" stroke="#334155" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="91.5" cy="37" r="1.2" fill="#0f172a"/>
+      <circle cx="96.5" cy="37" r="1.2" fill="#0f172a"/>
+      <circle cx="94" cy="40.5" r="1.6" fill="#be123c"/>
+
+      <!-- Carrocería del auto -->
+      <path d="M26 62L34 45C36.5 40.5 41 38 46.5 38H113.5C119 38 123.5 40.5 126 45L134 62C139 63.5 142 67 142 71.5V74C142 76.2 140.2 78 138 78H128C128 72.5 123.5 68 118 68C112.5 68 108 72.5 108 78H52C52 72.5 47.5 68 42 68C36.5 68 32 72.5 32 78H22C19.8 78 18 76.2 18 74V71.5C18 67 21 63.5 26 62Z" fill="#a7f3d0" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M40 54H120" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+
+      <!-- Ruedas -->
+      <circle cx="42" cy="76" r="8.5" fill="#475569" stroke="#1e293b" stroke-width="2.5"/>
+      <circle cx="42" cy="76" r="3.2" fill="#e2e8f0"/>
+      <circle cx="118" cy="76" r="8.5" fill="#475569" stroke="#1e293b" stroke-width="2.5"/>
+      <circle cx="118" cy="76" r="3.2" fill="#e2e8f0"/>
     </svg>
     <div class="brand-name">PetMovil</div>
-    <div class="brand-city">Salta</div>
-    <div class="badge">Traslado seguro de mascotas</div>
+    <div class="badge">Traslado de mascotas</div>
     <h1>Datos para Transferir</h1>
     <p class="subtitulo">Tocá el botón para copiar el alias</p>
   </div>
@@ -217,23 +199,13 @@
   <div class="card">
     <div class="etiqueta">Personal Pay</div>
     <p class="titular">Titular: <strong>Andrea Jimena Navarro Bravo</strong></p>
-    <div class="alias-box" id="aliasPetMovil">petmovilsalta</div>
-    <button onclick="copiarAlias('aliasPetMovil', this)">Copiar Alias</button>
-  </div>
-
-  <div class="chips">
-    <span class="chip">Pequeñas y medianas</span>
-    <span class="chip">30 min espera incluidos</span>
-    <span class="chip">Seguimiento en tiempo real</span>
+    <div class="alias-box" id="aliasPersonalPay">petmovilsalta</div>
+    <button onclick="copiarAlias('aliasPersonalPay', this)">Copiar Alias</button>
   </div>
 
   <div class="footer-card">
     <div class="gracias">¡Gracias por confiar en nuestro servicio!</div>
     <p class="nota">Una vez copiado, abrí tu app bancaria o billetera virtual y pegá el alias para transferir.</p>
-    <div class="contacto">
-      <span>IG: @petmovilsalta</span>
-      <span>WA: 3875 159222</span>
-    </div>
   </div>
 
   <script>
